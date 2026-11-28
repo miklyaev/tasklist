@@ -5,6 +5,7 @@ from sqlalchemy.orm import Session
 
 from config import settings
 from database import Base, get_db
+from helpers import register_and_login
 from main import app
 
 
