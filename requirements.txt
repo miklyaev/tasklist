@@ -8,7 +8,7 @@ bcrypt
 pydantic[email]
 python-jose[cryptography]
 pytest
-httpx2
+httpx
 
 
 
